@@ -10,4 +10,7 @@ function tabuada() {
 			break
 		}
 	} 
-	
+	console.log("Contagem decrescente:")
+	for (let i=10; i>=1; i--) {
+		console.log(i);
+	}
